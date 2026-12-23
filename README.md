@@ -22,7 +22,7 @@
 
 </div>
 
-Software Engineer at **Capgemini**, based in Bengaluru, India 🇮🇳
+Ex-Software Engineer at **Capgemini**, based in Bengaluru, India 🇮🇳
 
 I build backend systems and full-stack applications, with a growing focus on data analytics and AI-integration tooling.
 
